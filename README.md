@@ -1,4 +1,4 @@
-![Banner](BANNER_IMAGE_URL)
+![Banner](https://raw.githubusercontent.com/CJ-Mars19x/CJ-Mars19x/refs/heads/main/CJ-Mars19x-Banner.png)
 
 # 👋 Hello! I'm CJ - CJ-Mars19x 🌳🌴
 
@@ -23,4 +23,4 @@ I create websites, apps, games, and various digital projects. I'm also a **Minec
 
 - [Planet Minecraft](https://www.planetminecraft.com/member/cj-mars19x-tango/)
 
-![GIF](GIF_URL)
+![GIF](https://raw.githubusercontent.com/CJ-Mars19x/CJ-Mars19x/refs/heads/main/villager.gif)
