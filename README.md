@@ -15,9 +15,9 @@ I create websites, apps, games, and various digital projects. I'm also a **Minec
 
 ## 📌 Pinned Projects from GitHub
 
-- [File Link Web Download (FLWD)](https://github.com/CJ-Mars19/FLWD)
-- [Tic Tac-JC](https://github.com/CJ-Mars19/Tic_Tac-JC)
-- [C-GenRWorm](https://github.com/CJ-Mars19/C-GenRWorm)
+- [File Link Web Download (FLWD)](https://github.com/CJ-Mars19x/FLWD)
+- [Tic Tac-JC](https://github.com/CJ-Mars19x/Tic_Tac-JC)
+- [C-GenRWorm](https://github.com/CJ-Mars19x/C-GenRWorm)
 
 ## 🌎 Links
 
